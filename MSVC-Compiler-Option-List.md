@@ -18,3 +18,12 @@
   {AVX|AVX2|AVX512}        (x64で指定できる)  
   {ARMv7VE|VFPv4}          (ARMで指定できる)  
 }  
+・各アーキテクチャでの命令の種類  
+/arch:IA32	        拡張命令なし  
+/arch:SSE	        ストリーミング SIMD 拡張命令 (SSE)  
+/arch:SSE2	        ストリーミング SIMD 拡張命令 2 (SSE2) (規定)  
+/arch:AVX	        Advanced Vector Extensions (AVX)  
+/arch:AVX2	        Advanced Vector Extensions 2 命令(AVX2)  
+/arch:AVX512            Intel Advanced Vector Extensions 512 命令  
+/arch:ARMv7VE           ARMv7VE 仮想化拡張命令  
+/arch:VFPv4             ARM VFPv4 命令 (ARMの場合、デフォルト命令はVFPv3)  
