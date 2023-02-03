@@ -95,9 +95,9 @@
 ## 言語
 | Mode | Content |
 | :-- | :-- |
-| /constexpr:{depth[N]|backtrace[N]|steps[N]} | constexprコンパイル時に評価を制御 |
+| /constexpr:{depth[N]\|backtrace[N]\|steps[N]} | constexprコンパイル時に評価を制御 |
 | /openmp | #pragma ompをソースコードで有効にする |
-| /vd{0|1|2} | 隠しvtodispクラスメンバーの有効と無効を切り替える |
+| /vd{0\|1\|2} | 隠しvtodispクラスメンバーの有効と無効を切り替える |
 | /vmb | メンバーへのポインターに対して最適なクラスを使用する |
 | /vmg | メンバーへのポインターに対してジェネリッククラスを使用する |
 | /vmm | 多重継承を宣言する |
@@ -105,6 +105,7 @@
 | /vmv | 仮想継承を宣言する |
 | /Z7 | 古いデバック形式の情報を有効にする |
 | /Za | C89言語拡大を無効にする (非推奨) |
+
 /Zc:{`ここに入れる`} /Zeの標準動作を指定する 
 | Mode | Content |
 | :-- | :-- |
@@ -127,3 +128,4 @@
 | trigraphs | トライグラフを有効にします (obsolete、既定ではオフ) | 
 | twoPhase | 準拠していないテンプレートの解析動作を使用します (既定で準拠) |  
 | wchar_t | wchar_t は、typedef (既定では オン) ではなく、ネイティブ型です |
+
