@@ -84,3 +84,46 @@
 | /u | すべての定義済みマクロを削除 |
 | /X | 標準のインクルードディレクトリを無視 |
 
+[/D]  
+/D "WIN32"  
+/D "NDEBUG"  
+/D "_DEBUG"  
+/D "_CONSOLE"    
+/D "UNICODE"  
+/D "_UNICODE"  
+
+## 言語
+| Mode | Content |
+| :-- | :-- |
+| /constexpr:{depth[N]|backtrace[N]|steps[N]} | constexprコンパイル時に評価を制御 |
+| /openmp | #pragma ompをソースコードで有効にする |
+| /vd{0|1|2} | 隠しvtodispクラスメンバーの有効と無効を切り替える |
+| /vmb | メンバーへのポインターに対して最適なクラスを使用する |
+| /vmg | メンバーへのポインターに対してジェネリッククラスを使用する |
+| /vmm | 多重継承を宣言する |
+| /vms | 単一継承を宣言する |
+| /vmv | 仮想継承を宣言する |
+| /Z7 | 古いデバック形式の情報を有効にする |
+| /Za | C89言語拡大を無効にする (非推奨) |
+/Zc:{`ここに入れる`} /Zeの標準動作を指定する 
+| Mode | Content |
+| :-- | :-- |
+|alignedNew | C++ 17 の動的割り当て (C++ 17 では既定でオン) を有効にします |
+| auto | (既定ではオン) に標準 C++ の意味を適用し auto ます |
+| __cplusplus | __cplusplusサポートされている標準を報告するようにマクロを有効にします (既定ではオフ) |
+| externConstexptr | 変数の外部リンケージを有効に constexpr します (既定ではオフ) |
+| forScope | 標準 C++ for のスコープ規則を適用します (既定ではオン) |
+| implicitNoexcept | 必須の関数に対して暗黙的に有効に noexcept します (既定ではオン) |
+| inline | 参照されていない関数またはデータが COMDAT である場合、または内部リンケージのみを持つ場合 (既定ではオフ) は、削除します |
+| noexceptTypes | C++ 17 の noexcept 規則を適用します (既定では c++ 17 以降で) |
+| preprocessor | 新しい準拠プリプロセッサを使用します (既定ではオフになっていますが、C11/C17 は除きます) |
+| referenceBinding | UDT の一時停止は、非定数の左辺値参照にバインドされません (既定ではオフ) |
+| rvalueCast | 標準 C++ 明示的な型変換規則を適用します (既定ではオフ) |
+| sizedDealloc | C++ 14 グローバルサイズ割り当て解除関数を有効にします (既定ではオン) |
+| strictStrings | 文字列リテラル char* または wchar_t* 変換 (既定ではオフ) を無効にします |
+| ternary | オペランドの型に条件演算子規則を適用します (既定ではオフ) |
+| threadSafeInit |スレッドセーフなローカルの静的初期化 (既定ではオン) を有効にします |  
+| throwingNew | エラーが発生した場合は operator new をスローします (既定ではオフ) |
+| trigraphs | トライグラフを有効にします (obsolete、既定ではオフ) | 
+| twoPhase | 準拠していないテンプレートの解析動作を使用します (既定で準拠) |  
+| wchar_t | wchar_t は、typedef (既定では オン) ではなく、ネイティブ型です |
