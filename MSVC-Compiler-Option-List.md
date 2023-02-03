@@ -27,5 +27,5 @@
 | /arch:AVX | Advanced Vector Extensions (AVX) |
 | /arch:AVX2 | Advanced Vector Extensions 2 命令(AVX2) |
 | /arch:AVX512 | Intel Advanced Vector Extensions 512 命令 |
-/arch:ARMv7VE           ARMv7VE 仮想化拡張命令  
-/arch:VFPv4             ARM VFPv4 命令 (ARMの場合、デフォルト命令はVFPv3)  
+| /arch:ARMv7VE | ARMv7VE 仮想化拡張命令 |
+| /arch:VFPv4 | ARM VFPv4 命令 (ARMの場合、デフォルト命令はVFPv3) |
