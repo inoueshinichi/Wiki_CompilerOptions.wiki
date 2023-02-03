@@ -29,3 +29,16 @@
 | /arch:AVX512 | Intel Advanced Vector Extensions 512 命令 |
 | /arch:ARMv7VE | ARMv7VE 仮想化拡張命令 |
 | /arch:VFPv4 | ARM VFPv4 命令 (ARMの場合、デフォルト命令はVFPv3) |
+
+## 共通言語ランタイム(CLS)
+/clr[:オプション]で1つ以上のオプションを選択  
+  :なし  
+  :NetCore  
+  :nostdlib  
+  :pure                 非推奨(visual studio 2017以降で削除)  
+  :safe                 非推奨(visual studio 2017以降で削除)  
+  :noAssembly           非推奨  
+  :initialAppDomain 
+
+
+
